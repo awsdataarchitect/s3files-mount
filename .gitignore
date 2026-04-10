@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# CDK
+infra/cdk.out/
+infra/.cdk.staging/
+infra/cdk.context.json
+infra/cdk-outputs.json
+infra/*.js
+infra/*.d.ts
+!infra/jest.config.js
+
+# Build artifacts
+target/
+
+# OS
+.DS_Store
+
+# Docker
+docker/.env
+
+# Drafts (not for repo)
+blog-draft.md
+linkedin-draft.md
+
+# Diagrams source (export PNGs for repo)
+diagrams/*.excalidraw

@@ -1,0 +1,13 @@
+services:
+  s3files:
+    build: .
+    container_name: s3files-nfs
+    privileged: true
+    ports:
+      - "8080:8080"
+    environment:
+      - FS_ID=${FS_ID}
+      - MOUNT_TARGET_IP=${MOUNT_TARGET_IP}
+      - AWS_REGION=${AWS_REGION:-us-east-2}
+    volumes:
+      - ${HOME}/.aws:/root/.aws:ro
